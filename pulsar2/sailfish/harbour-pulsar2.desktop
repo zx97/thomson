@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Pulsar II
+Comment=Native port of the 1984 Loriciels classic
+Icon=harbour-pulsar2
+Exec=/usr/bin/qmlscene -I /usr/share/harbour-pulsar2/qml /usr/share/harbour-pulsar2/qml/harbour-pulsar2.qml
+Terminal=false
+Categories=Game;
+X-Nemo-Application-Type=no-invoker
+
+[X-Sailjail]
+Sandboxing=Disabled
