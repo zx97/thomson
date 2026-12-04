@@ -1,0 +1,20 @@
+# Build trees and packaged artefacts
+build/
+build-release/
+dist/
+*.o
+*.so
+*.exe
+*.dll
+
+# Local game data and captures: never in the repository
+work/
+*.bin
+*.k7
+*.ppm
+docs/screenshots/
+
+# Tool state
+.codegraph/
+__pycache__/
+*.pyc
